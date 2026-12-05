@@ -1,0 +1,7 @@
+# private documents: never publish
+Academic Transcript*.pdf
+DEGREE*.pdf
+class_10.pdf
+class_12.pdf
+transcript*.pdf
+.DS_Store
